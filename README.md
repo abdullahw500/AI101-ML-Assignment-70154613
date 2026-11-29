@@ -3,7 +3,7 @@ Machine Learning Assignment
 
 - **Name:** Abdullah Waheed
 - **Roll Number:** 70154613
-- **Section:** 70154613
+- **Section:** (B)
 - **Course:** Introduction to Artificial Intelligence
 - **University:** The University of Lahore
 
