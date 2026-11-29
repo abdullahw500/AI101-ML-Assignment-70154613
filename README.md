@@ -1,6 +1,5 @@
-# AI-101 Machine Learning Assignment
+ Machine Learning Assignment
 
-## Student Information
 
 - **Name:** Abdullah Waheed
 - **Roll Number:** 70154613
